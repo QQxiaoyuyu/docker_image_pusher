@@ -70,7 +70,7 @@
 #registry.k8s.io/etcd:3.6.8-0
 #jetbrains/qodana-jvm-community:2026.2
 library/redis:8.10.3-trixie
-library/postgres:18.7-trixie
+postgres:18.7-trixie
 jumpserver/core:v5.2.1-ce
 jumpserver/kael:v5.2.1-ce
 jumpserver/koko:v5.2.1-ce
