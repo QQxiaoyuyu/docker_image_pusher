@@ -69,8 +69,8 @@
 #registry.k8s.io/pause:3.10.2
 #registry.k8s.io/etcd:3.6.8-0
 #jetbrains/qodana-jvm-community:2026.2
-redis:8.10.3-trixie
-postgres:18.7-trixie
+library/redis:8.10.3-trixie
+library/postgres:18.7-trixie
 jumpserver/core:v5.2.1-ce
 jumpserver/kael:v5.2.1-ce
 jumpserver/koko:v5.2.1-ce
